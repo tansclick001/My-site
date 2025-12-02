@@ -1,0 +1,285 @@
+    :root{
+      --primary:#004e89;
+      --accent:#00bcd4;
+      --bg:#f4f6f8;
+      --card:#ffffff;
+    }
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: var(--bg);
+      color: #222;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    header {
+      background-color: #004e89;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      gap: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #00ffff;
+    }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+    .hamburger span {
+      width: 25px;
+      height: 3px;
+      background: white;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.open span:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger.open span:nth-child(3) {
+      transform: rotate(-45deg) translate(6px, -6px);
+    }
+    .mobile-nav {
+      position: fixed;
+      top: 60px;
+      right: -100%;
+      width: 60%;
+      height: calc(100% - 60px);
+      background: #004e89;
+      padding: 2rem 1.5rem;
+      padding-top: 5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      z-index: 999;
+      transition: right 0.4s ease-in-out;
+    }
+    .mobile-nav.active {
+      right: 0;
+    }
+    .mobile-nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: background 0.3s;
+      padding: 0.5rem;
+      border-radius: 5px;
+    }
+    .mobile-nav a:hover {
+      background: #006bb3;
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 100vw;
+      background: rgba(0,0,0,0.4);
+      display: none;
+      z-index: 998;
+    }
+    .overlay.active {
+      display: block;
+    }
+    .hero {
+      background-image: url('https://images.pexels.com/photos/450035/pexels-photo-450035.jpeg?cs=srgb&dl=smartphone-desk-laptop-450035.jpg&fm=jpg');
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+      background-attachment: fixed;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 0.6rem;
+    }
+    .hero p {
+      font-size: 1rem;
+      color: #f4f4f4;
+    }
+    .announcement {
+      overflow: hidden; /* Text ko hide karega jab scroll ho */
+      white-space: nowrap; /* Text ko single line mein rakhega */
+      background: #fffbdd;
+      padding: 1rem;
+      text-align: center;
+      font-weight: bold;
+      color: #222;
+    }
+    .announcement-text {
+         display: inline-block;
+         animation: scroll-left 20s linear infinite; /* 20s speed, adjust kar */
+       }
+       @keyframes scroll-left {
+         0% { transform: translateX(100%); } /* Right se start */
+         100% { transform: translateX(-100%); } /* Left tak jaaye */
+       }
+       @media (prefers-reduced-motion: reduce) { .announcement-text { animation: none; } }
+
+    .content-wrapper { display:flex; gap:1.5rem; padding:1.5rem; align-items:flex-start; max-width:1200px; margin:0 auto; }
+
+    .main-content {
+      flex: 3;
+      min-width:0;
+    }
+    .main-content h2 {
+      color: #004e89;
+      margin-bottom: 1rem;
+    }
+    .blog-card {
+      background: var(--card);
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .blog-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 0.6rem;
+    }
+    .blog-card h3 {
+      color: #004e89;
+      margin-bottom: 0.5rem;
+    }
+    .blog-card p {
+      margin-bottom: 0.5rem;
+    }
+    .blog-card a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+    .blog-card a:hover {
+      text-decoration: underline;
+    }
+    .sidebar {
+      flex: 1.2;
+    }
+    .sidebar h3 {
+      background: #004e89;
+      color: white;
+      padding: 0.8rem;
+      border-radius: 5px 5px 0 0;
+    }
+    .sidebar ul {
+      background: white;
+      padding: 1rem;
+      list-style: none;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .sidebar ul li {
+      margin-bottom: 0.8rem;
+    }
+    .sidebar ul li a {
+      color: #004e89;
+      text-decoration: none;
+    }
+    .sidebar ul li a:hover {
+      color: #00bcd4;
+    }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .category-box {
+      background: linear-gradient(135deg, #00bcd4, #2196f3);
+      color: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .category-box:hover {
+      transform: scale(1.05);
+    }
+    .enter-btn {
+      text-align: center;
+      margin: 2rem;
+    }
+    .enter-btn button {
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      background: #004e89;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .enter-btn button:hover {
+      background: #00325f;
+    }
+    footer {
+      background: #004e89;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  @media (max-width: 768px) {
+      .logo {
+        font-size: 1.5rem;
+      }
+      nav {
+        display: none;
+      }
+      .hamburger {
+        display: flex;
+      }
+      .mobile-nav {
+        top: 60px;
+      }
+      .content-wrapper {
+        flex-direction: column;
+      }
+      .categories {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 480px) {
+      .main-content {
+        min-width: 100%;
+      }
+      .category-box {
+        padding: 1rem;
+      }
+      .popup-content {
+        width: 95%;
+      }
+    }

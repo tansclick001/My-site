@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Navbar 2 - Sticky + Dropdown</title>
+<style>
+  :root{--bg:#ffffff;--nav:#0f172a;--accent:#ffd166;--muted:#94a3b8;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:Segoe UI,Arial;background:#f1f5f9;color:#0b1220;}
+
+  header{position:sticky;top:0;z-index:90;background:var(--nav);color:white;box-shadow:0 4px 18px rgba(2,6,23,0.4);}
+  .topbar{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:12px;}
+  .brand{font-size:20px;font-weight:800;color:var(--accent);text-decoration:none;}
+  .menu{display:flex;gap:14px;align-items:center;}
+  .menu a{color:white;text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600;}
+  .menu a:hover{background:rgba(255,255,255,0.03);}
+
+  /* dropdown */
+  .dropdown{position:relative;}
+  .dropdown > a::after{content:" ▾";font-size:12px;color:#cbd5e1;}
+  .dropdown ul{position:absolute;left:0;top:46px;background:white;color:#0b1220;min-width:160px;border-radius:8px;padding:8px 0;box-shadow:0 10px 30px rgba(2,6,23,0.2);display:none;list-style:none;}
+  .dropdown ul li{padding:8px 12px;}
+  .dropdown ul li a{color:inherit;text-decoration:none;font-weight:600;}
+  .dropdown:hover ul{display:block;}
+
+  /* search */
+  .search{display:flex;align-items:center;background:#0b1220;border-radius:8px;padding:6px 8px;}
+  .search input{border:none;background:transparent;color:white;outline:none;width:180px;padding:6px;}
+  .search button{border:none;background:var(--accent);padding:6px 8px;border-radius:6px;margin-left:8px;font-weight:700;cursor:pointer;color:#06121a;}
+
+  @media (max-width:760px){
+    .menu{display:none;}
+    .search input{width:100px;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <a class="brand" href="/">CBA Computer Institute</a>
+
+    <nav role="navigation" aria-label="Main navigation" class="menu">
+      <a href="index.html">Home</a>
+      <div class="dropdown" aria-haspopup="true">
+        <a href="services.html">Services</a>
+        <ul aria-label="submenu">
+          <li><a href="tour.html">Tour Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </div>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+
+    <form class="search" role="search" action="search.html" method="get" aria-label="Site search">
+      <input name="q" type="search" placeholder="Search..." aria-label="Search site">
+      <button type="submit">Go</button>
+    </form>
+  </div>
+</header>
+
+<main style="padding:32px;max-width:1100px;margin:auto;">
+  <h1>Navbar 2 — Sticky + Dropdown</h1>
+  <p>SEO & accessibility: dropdown links are real anchor tags, search uses GET (indexable). Header is sticky for better UX.</p>
+</main>
+</body>
+</html>

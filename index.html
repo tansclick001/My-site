@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CBA Computer Institute - Best institute for CCC, Tally, MS Office, Web Designing, and more. Join our online exam platform and grow your skills in Kashipur." />
+  <meta name="keywords" content="CBA Computer Institute, CCC Course, Tally Training, MS Office, Online Exam, Web Designing, Education Kashipur, Computer Courses" />
+  <meta name="author" content="CBA Computer Institute" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="CBA Computer Institute | Learn & Grow" />
+  <meta property="og:description" content="Join CBA Computer Institute for top-notch CCC, Tally, and MS Office courses with an online exam platform." />
+  <meta property="og:image" content="https://www.cbainstitute.in/img/hero-bg.jpg" />
+  <meta property="og:type" content="website" />
+  <title>CBA Computer Institute | Learn & Grow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Questrial&display=swap" rel="stylesheet">
+
+  <style>
+      :root{
+      --primary:#004e89;
+      --accent:#00bcd4;
+      --bg:#f4f6f8;
+      --card:#ffffff;
+      --btn: #890043;
+      --mobilenav: #678e8aed;
+      --sidebar: #3e565e;
+      --sidebarlinks: #3182ce;
+      --mobilenavclr: #1f3229;
+      --mobilenavhover: #088867;
+      --category: linear-gradient(135deg, #4fd1c5, #3182ce);
+    }
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Noto Sans Devanagari', Poppins, sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: var(--bg);
+      color: #222;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    header {
+      background-color: #088867;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .logo {
+      font-family: "Montserrat", sans-serif;
+      font-optical-sizing: auto;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      gap: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #00ffff;
+    }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+    .hamburger span {
+      width: 25px;
+      height: 3px;
+      background: white;
+      border-radius: 3px;
+      transition: all 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.open span:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger.open span:nth-child(3) {
+      transform: rotate(-45deg) translate(6px, -6px);
+    }
+    .mobile-nav {
+      position: fixed;
+      top: 60px;
+      right: -100%;
+      width: 60%;
+      height: calc(100% - 60px);
+      background: var(--mobilenav);
+      padding: 2rem 1.5rem;
+      padding-top: 5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      z-index: 999;
+      transition: right 0.4s ease-in-out;
+    }
+    .mobile-nav.active {
+      right: 0;
+    }
+    .mobile-nav a {
+      color: var(--mobilenavclr);
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: background 1s;
+      padding: 0.5rem;
+      border-radius: 5px;
+    }
+    .mobile-nav a:hover {
+      background: var(--mobilenavhover);
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 100vw;
+      background: rgba(0,0,0,0.8);
+      display: none;
+      z-index: 998;
+    }
+    .overlay.active {
+      display: block;
+    }
+  .hero {
+    background-image: linear-gradient(rgba(20, 30, 50, 0.5), rgba(20, 30, 50, 0.5)),
+                      url('images/hero_image.jpg');
+    color: white;
+    padding: 4rem 2rem;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+   
+}
+
+    .hero h1 {
+      color: #b9ba07;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+      font-size: 3rem;
+      margin-bottom: 0.6rem;
+      font-family: "Questrial", sans-serif;
+      font-weight: 400;
+    }
+    .hero p {
+      font-size: 1rem;
+      color: #f4f4f4;
+    }
+    .announcement {
+      overflow: hidden; /* Text ko hide karega jab scroll ho */
+      white-space: nowrap; /* Text ko single line mein rakhega */
+      background: #fffbdd;
+      padding: 1rem;
+      text-align: center;
+      font-weight: bold;
+      color: #222;
+    }
+    .announcement-text {
+         display: inline-block;
+         animation: scroll-left 20s linear infinite; /* 20s speed, adjust kar */
+       }
+       @keyframes scroll-left {
+         0% { transform: translateX(200%); } /* Right se start */
+         100% { transform: translateX(-200%); } /* Left tak jaaye */
+       }
+       @media (prefers-reduced-motion: reduce) { .announcement-text { animation: none; } }
+
+    .content-wrapper { display:flex; gap:1.5rem; padding:1.5rem; align-items:flex-start; max-width:1200px; margin:0 auto;}
+
+    .main-content {
+      flex: 3;
+      min-width:0;
+    }
+    .main-content h2 {
+      color: #004e89;
+      margin-bottom: 1rem;
+    }
+    .blog-card {
+      background: var(--card);
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .blog-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 0.6rem;
+    }
+    .blog-card h3 {
+      color: #004e89;
+      margin-bottom: 0.5rem;
+      font-family: Noto Sans Devanagari, sans-serif;  font-optical-sizing: auto;  font-weight: bold;  font-variation-settings: "wdth" 100;
+    }
+    .blog-card p {
+      margin-bottom: 0.5rem;
+      font-family: Noto Sans Devanagari, sans-serif;  font-optical-sizing: auto;  font-weight: 350;  font-variation-settings: wdth 100;
+    }
+    .blog-card a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+    .blog-card a:hover {
+      text-decoration: underline;
+    }
+    .sidebar {
+      flex: 1.2;
+    }
+    .sidebar h3 {
+      background: var(--sidebar);
+      color: white;
+      padding: 0.8rem;
+      border-radius: 5px 5px 0 0;
+    }
+    .sidebar ul {
+      background: white;
+      padding: 1rem;
+      list-style: none;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .sidebar ul li {
+      margin-bottom: 0.8rem;
+    }
+    .sidebar ul li a {
+      color: var(--sidebarlinks);
+      text-decoration: none;
+    }
+    .sidebar ul li a:hover {
+      color: #00bcd4;
+    }
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      padding: 2rem;
+    }
+    .category-box {
+      background: var(--category);
+      color: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    .category-box:hover {
+      transform: scale(1.05);
+    }
+    .enter-btn {
+      text-align: center;
+      margin: 2rem;
+    }
+    .enter-btn button {
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      background: var(--btn);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .enter-btn button:hover {
+      background: #00325f;
+    }
+    footer {
+      background: #004e89;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  @media (max-width: 768px) {
+      .logo {
+        font-size: 1.5rem;
+      }
+      nav {
+        display: none;
+      }
+      .hamburger {
+        display: flex;
+      }
+      .mobile-nav {
+        top: 60px;
+      }
+      .content-wrapper {
+        align-items: center;
+        flex-direction: column;
+      }
+      .categories {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 480px) {
+      header{
+        padding: 1rem 1rem;
+      }
+
+      .logo {
+        font-size: 1.2rem;
+      }
+      .hero {
+        height: 200px;
+        padding: 4rem 1rem;
+      }
+      .hero h1 {
+        line-height: 1.2rem;
+        font-size: 1.2rem;
+        color: #b9ba07;
+        
+
+      }
+      .hero p {
+        font-size: 0.4rem;
+      }
+      .main-content {
+        min-width: 100%;
+      }
+      .category-box {
+        padding: 1rem;
+      }
+      .popup-content {
+        width: 95%;
+      }
+    }
+
+    </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "CBA Computer Institute",
+      "url": "<?php echo $canonical; ?>",
+      "description": "Leading institute offering CCC, Tally, MS Office, and more with online exam facilities.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kashipur",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "potentialAction": {
+        "@type": "RegisterAction",
+        "target": "https://www.cbainstitute.in/login.html",
+        "name": "Register for Courses"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">CBA Computer Institute</div>
+    <div class="hamburger" id="hamburgerBtn" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <a href="index.php">Home</a>
+      <a href="#categories">Courses</a>
+      <a href="check_resultData.html">Result</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact">Student Verification</a>
+    </nav>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.php">Home</a>
+    <a href="#categories">Courses</a>
+    <a href="check_resultData.html">Result</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="overlay" id="navOverlay" onclick="toggleMenu()"></div>
+  <div class="hero">
+    <h1>Welcome to CBA Computer Institute</h1>
+    <p>Quality Education | ISO 9001:2015 Certified</p>
+  </div>
+
+  <div class="announcement">
+    <div class="announcement-text">🚨 CCC Exam Notice: CCC Online Test Portal is Now Live 🚀</div>
+  </div>
+
+  <div class="content-wrapper">
+
+    <div class="main-content">
+
+      <h2>Read</h2>
+      <div class="blog-card">
+        <img src="img/blog1.jpg" alt="आगामी Sarkari Exams" loading="lazy" />
+        <h3 >आगामी Sarkari Exams — अगस्त से दिसंबर 2025: तिथियाँ, नोटिस और तैयारी गाइड</h3>
+        <p>AIIMS CRE, SSC (CGL, CHSL, MTS, Stenographer), MPPSC, WB CEE-AMPAI और अन्य भर्ती — विस्तृत सारांश और 8-सप्ताह तैयारी योजना।...</p>
+        <a href="blog1.html">Read more</a>
+      </div>
+
+      <div class="enter-btn">
+        <button onclick="window.location.href='Exam-Portal'">Enter Exam Portal</button>
+      </div>
+
+    </div>
+
+    <div class="sidebar">
+      <h3>💻 Computer Courses & Learning</h3>
+      <ul>
+        <li><a href="#">Basic Computer Knowledge</a></li>
+        <li><a href="#">CCC Course Tips & Tricks</a></li>
+        <li><a href="#">Tally & Accounting Software</a></li>
+        <li><a href="#">MS Office Mastery</a></li>
+        <li><a href="#">Computer Typing Practice</a></li>
+      </ul>
+      <h3>🏢 CBA Institute Updates</h3>
+      <ul>
+        <li><a href="#">Admission Open</a></li>
+        <li><a href="#">New Batch Announcements</a></li>
+        <li><a href="#">Upcoming Exams & Schedules</a></li>
+        <li><a href="#">Student Feedback & Testimonials</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </div>
+    <h1>Welcome to My First GitHub Hosted Website</h1>
+    <p>This is a simple project uploaded using Git and GitHub.</p>
+    <p>Hello World</p>
+    <button onclick="showMessage()">Click Me</button>
+
+  </div>
+  <section id="categories" class="categories">
+    <div class="category-box">CCC (Course on Computer Concept)</div>
+    <div class="category-box">Tally Prime (AI)</div>
+    <div class="category-box">MS Office (Word, Excel, PowerPoint)</div>
+    <div class="category-box">Advance Excel (ChatGPT)</div>
+    <div class="category-box">Web Designing (HTML, CSS, JS, PHP)</div>
+    <div class="category-box">PGDCA / DCA / O Level</div>
+    <div class="category-box">Hindi & English Typing</div>
+    <div class="category-box">Class 6–10th (Maths/Science)</div>
+    <div class="category-box">Class 11–12th (Maths)</div>
+  </section>
+  <footer>
+    &copy; 2025 CBA Computer Institute. Designed with ❤️ for Education.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
